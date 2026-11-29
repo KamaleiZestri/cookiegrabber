@@ -1,0 +1,9 @@
+-cp src
+-cp test
+-D analyzer-optimize
+-main LibTest
+
+-lib sqlite3
+-lib crypto
+
+--hl bin/main.hl
